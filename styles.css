@@ -94,7 +94,7 @@ p.yr-sub{margin:0 0 18px;color:var(--muted);max-width:680px}
 .yr-art.motif-soda::after{background-image:radial-gradient(rgba(255,255,255,.38) 3px,transparent 4.5px),radial-gradient(rgba(255,255,255,.22) 6px,transparent 7.5px),radial-gradient(rgba(255,255,255,.30) 2px,transparent 3.5px),repeating-linear-gradient(0deg,rgba(255,255,255,.05) 0 2px,transparent 2px 5px);background-size:46px 46px,74px 74px,30px 30px,auto;background-position:0 0,18px 22px,8px 30px,0 0}
 .yr-art.motif-chips::after{background-image:repeating-linear-gradient(45deg,rgba(255,255,255,.17) 0 7px,transparent 7px 16px),repeating-linear-gradient(0deg,rgba(255,255,255,.05) 0 2px,transparent 2px 5px)}
 .yr-art.motif-candy::after{background-image:repeating-conic-gradient(from 0deg at 50% 50%,rgba(255,255,255,.13) 0deg 14deg,transparent 14deg 30deg),repeating-linear-gradient(0deg,rgba(255,255,255,.05) 0 2px,transparent 2px 5px)}
-.yr-art.big{height:360px;font-size:4.2rem;border:2px solid var(--ink);border-radius:18px;box-shadow:var(--sh-lg)}
+.yr-art.big{height:auto;min-height:280px;max-height:440px;font-size:4.2rem;border:2px solid var(--ink);border-radius:18px;box-shadow:var(--sh-lg)}
 .yr-art.big.motif-soda::after{background-size:72px 72px,116px 116px,48px 48px,auto}
 .yr-ribbon{position:absolute;top:10px;right:10px;z-index:2;background:var(--gold);color:var(--ink);font-size:.72rem;font-weight:800;letter-spacing:var(--track);text-transform:uppercase;padding:3px 10px;border-radius:var(--r-pill);text-shadow:none;border:2px solid var(--ink)}
 .yr-corner{position:absolute;top:10px;left:10px;background:var(--violet);color:#fff;font-size:.66rem;font-weight:800;letter-spacing:var(--track);text-transform:uppercase;text-align:center;padding:4px 10px;border-radius:var(--r-pill);border:2px solid var(--ink);z-index:2;text-shadow:none;white-space:nowrap}
@@ -203,7 +203,7 @@ h1.yr-page{font-size:clamp(1.9rem,5vw,2.7rem);font-weight:900;letter-spacing:-.0
   .yr-buy-panel{position:static}
   .yr-mobilebar{display:flex;align-items:center;gap:12px;position:sticky;bottom:0;z-index:25;background:var(--paper);border-top:2px solid var(--ink);padding:10px 2px calc(10px + env(safe-area-inset-bottom));margin-top:10px}
   main{padding-bottom:env(safe-area-inset-bottom)}
-  .yr-mobilebar .nm{font-weight:800;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .yr-mobilebar .nm{font-weight:800;flex:1;min-width:0;white-space:normal;overflow:visible}
   .yr-mobilebar .yr-stashbtn{flex:none}
 }
 /* Round 12.2: compact phone header. The sticky desktop header measured
