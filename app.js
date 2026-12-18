@@ -291,7 +291,7 @@
       searchResults.appendChild(li);
     });
     if(searchStatus){
-      if(!q) searchStatus.textContent = 'All ' + INDEX.length + ' finds \u2014 start typing to narrow by candy bar, maker, or flavor. Showing the first 30.';
+      if(!q) searchStatus.textContent = 'All ' + INDEX.length + ' finds \u2014 start typing to narrow by cereal, maker, or flavor. Showing the first 30.';
       else if(res.length) searchStatus.textContent = res.length + (res.length === 1 ? ' find matches' : ' finds match') + ' \u201C' + raw.trim() + '\u201D' + (res.length > 30 ? ' \u2014 showing the first 30.' : '.');
       else searchStatus.textContent = 'No finds match \u201C' + raw.trim() + '\u201D yet \u2014 try a maker, a flavor, or an aisle name.';
     }
